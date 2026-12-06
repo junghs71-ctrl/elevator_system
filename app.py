@@ -1431,4 +1431,4 @@ if __name__ == "__main__":
     print("승강기 메뉴얼 · 시운전 관리 시스템 V5 실행")
     print("접속 주소: http://0.0.0.0:5001")
     print("같은 네트워크의 PC에서는 http://서버IP:5001 로 접속하세요.")
-    app.run(host="0.0.0.0", port=5001, debug=false)
+    app.run(host="0.0.0.0", port=5001, debug=False)
